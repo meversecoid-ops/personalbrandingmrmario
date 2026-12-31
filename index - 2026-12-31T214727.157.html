@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#3B2A1D">
+<title>Mario Matt — Personal Branding DNA 2027</title>
+<meta name="description" content="Dashboard monitoring & master brand guideline Mario Matt — Grow Without Age Limits.">
+<style>
+:root{
+  --brown-900:#2B1D13;
+  --brown-800:#3B2A1D;
+  --brown-700:#4F3826;
+  --brown-600:#6B4F38;
+  --brown-400:#8C6F52;
+  --beige-50:#FDFBF7;
+  --beige-100:#F7F1E7;
+  --beige-200:#F1E8D9;
+  --beige-300:#E4D7C1;
+  --beige-400:#D3BFA2;
+  --gold:#C5A46D;
+  --gold-dark:#A8884F;
+  --white:#FFFFFF;
+  --ink:#262727;
+  --muted:#7A6A5C;
+  --ok:#5E7F55;
+  --radius:14px;
+  --shadow:0 1px 2px rgba(43,29,19,.06),0 8px 24px rgba(43,29,19,.07);
+  --nav-h:62px;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  background:var(--beige-100);
+  color:var(--ink);
+  font-size:15px;line-height:1.6;
+  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 14px);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;margin:0;line-height:1.25;color:var(--brown-900)}
+p{margin:0 0 10px}
+a{color:var(--brown-700)}
+small{font-size:12px}
+
+/* ============ HEADER ============ */
+header{
+  position:sticky;top:0;z-index:50;
+  background:var(--brown-800);
+  color:var(--beige-100);
+  padding:10px 16px 10px;
+  padding-top:calc(10px + env(safe-area-inset-top));
+  box-shadow:0 2px 14px rgba(43,29,19,.25);
+}
+.hd-row{display:flex;align-items:center;gap:10px}
+.logo{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--white);line-height:1.1}
+.logo span{display:block;font-size:9px;letter-spacing:.3em;color:var(--gold);font-family:var(--sans);font-weight:600;margin-top:3px}
+.hd-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.ring{width:42px;height:42px;flex:0 0 42px;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:10px;font-weight:700;color:var(--gold);font-family:var(--sans)}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(197,164,109,.4);background:rgba(255,255,255,.06);color:var(--beige-200);display:grid;place-items:center;cursor:pointer}
+.icon-btn:active{background:rgba(255,255,255,.14)}
+.tagline{font-family:var(--serif);font-style:italic;font-size:11.5px;color:var(--gold);margin-top:7px;letter-spacing:.04em}
+
+/* ============ SEARCH ============ */
+.search-wrap{display:none;margin-top:10px}
+.search-wrap.on{display:block}
+.search-wrap input{
+  width:100%;padding:11px 14px;border-radius:10px;border:1px solid rgba(197,164,109,.45);
+  background:var(--brown-900);color:var(--beige-100);font-size:14px;font-family:var(--sans);
+}
+.search-wrap input::placeholder{color:#9b8771}
+.search-res{margin-top:8px;max-height:46vh;overflow:auto;border-radius:10px}
+.search-res button{
+  display:block;width:100%;text-align:left;background:var(--brown-700);color:var(--beige-100);
+  border:0;border-bottom:1px solid rgba(197,164,109,.18);padding:10px 12px;font-size:13px;cursor:pointer;font-family:var(--sans);
+}
+.search-res button b{color:var(--gold);font-size:10px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:2px}
+
+/* ============ LAYOUT ============ */
+main{max-width:860px;margin:0 auto;padding:16px 14px 10px}
+.tab-panel{display:none;animation:fade .28s ease}
+.tab-panel.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.page-head{margin:2px 0 16px}
+.page-head .kicker{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
+.page-head h2{font-size:23px;margin-top:4px}
+.page-head p{color:var(--muted);font-size:13.5px;margin-top:6px}
+
+.card{
+  background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);
+  border:1px solid var(--beige-300);margin-bottom:14px;overflow:hidden;
+}
+.card-h{padding:14px 16px;display:flex;align-items:flex-start;gap:12px;cursor:pointer;user-select:none}
+.card-h .no{
+  font-family:var(--serif);font-size:12px;font-weight:700;color:var(--white);background:var(--brown-700);
+  min-width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:0 0 28px;letter-spacing:.02em;
+}
+.card-h h3{font-size:15.5px;flex:1}
+.card-h .sub{display:block;font-family:var(--sans);font-weight:500;font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+.chev{flex:0 0 18px;color:var(--brown-400);transition:transform .25s;margin-top:4px}
+.card.open .chev{transform:rotate(180deg)}
+.card-b{display:none;padding:0 16px 16px;border-top:1px solid var(--beige-200)}
+.card.open .card-b{display:block}
+.card-b>*:first-child{margin-top:14px}
+
+.block{margin:16px 0 0}
+.block-t{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:8px;font-family:var(--sans)}
+
+/* ============ TABLE ============ */
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{
+  text-align:left;background:var(--beige-200);color:var(--brown-800);font-weight:700;
+  font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:8px 10px;border-bottom:1px solid var(--beige-300);
+}
+.tbl td{padding:9px 10px;border-bottom:1px solid var(--beige-200);vertical-align:top;color:var(--ink)}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:600;color:var(--brown-800)}
+.tbl-scroll{overflow-x:auto;border:1px solid var(--beige-300);border-radius:10px;-webkit-overflow-scrolling:touch}
+
+/* ============ LIST ============ */
+ul.dot{margin:0;padding-left:0;list-style:none}
+ul.dot li{position:relative;padding:6px 0 6px 18px;font-size:13.5px;border-bottom:1px dashed var(--beige-300)}
+ul.dot li:last-child{border-bottom:0}
+ul.dot li:before{content:"";position:absolute;left:2px;top:14px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+
+/* DO / DONT */
+.dd{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:620px){.dd{grid-template-columns:1fr 1fr}}
+.dd-col{border-radius:10px;padding:12px 14px;font-size:13px}
+.dd-do{background:#F2F5EF;border:1px solid #D7E0CF}
+.dd-dont{background:#FBF1EC;border:1px solid #EBD6C9}
+.dd-col h5{margin:0 0 8px;font-family:var(--sans);font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.dd-do h5{color:#4C6B42}.dd-dont h5{color:#A4603D}
+.dd-col ul{margin:0;padding-left:16px}
+.dd-col li{margin-bottom:6px}
+
+/* ============ PILLARS ============ */
+.pill-nav{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.pill-nav::-webkit-scrollbar{display:none}
+.pill-nav button{
+  white-space:nowrap;border:1px solid var(--beige-400);background:var(--white);color:var(--brown-700);
+  padding:8px 13px;border-radius:999px;font-size:12.5px;font-weight:600;cursor:pointer;font-family:var(--sans);
+}
+.pill-nav button.on{background:var(--brown-800);color:var(--beige-100);border-color:var(--brown-800)}
+.pillar-card{border-left:4px solid var(--gold)}
+.pillar-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.share{
+  font-family:var(--serif);font-size:20px;font-weight:700;color:var(--brown-800);
+  background:var(--beige-200);border-radius:9px;padding:4px 10px;
+}
+.core{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--brown-700);background:var(--beige-100);
+  border-left:3px solid var(--gold);padding:10px 12px;border-radius:0 8px 8px 0;margin:12px 0}
+.bar{height:7px;background:var(--beige-300);border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brown-700),var(--gold));border-radius:99px}
+.tag{display:inline-block;background:var(--beige-200);color:var(--brown-700);border-radius:6px;padding:3px 8px;font-size:11px;font-weight:600;margin:0 5px 5px 0}
+
+/* ============ SWATCH ============ */
+.sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.sw{border:1px solid var(--beige-300);border-radius:10px;overflow:hidden;cursor:pointer;background:var(--white)}
+.sw .chip{height:52px}
+.sw .meta{padding:7px 9px}
+.sw .meta b{display:block;font-size:11.5px;color:var(--brown-900)}
+.sw .meta code{font-size:11px;color:var(--muted)}
+.sw .meta small{display:block;font-size:10px;color:var(--muted);margin-top:3px;line-height:1.35}
+
+/* ============ TIMELINE ============ */
+.tl{position:relative;padding-left:22px}
+.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--beige-300)}
+.tl-item{position:relative;padding:0 0 14px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item:before{content:"";position:absolute;left:-19px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--white);border:3px solid var(--gold)}
+.tl-item b{display:block;font-size:11px;letter-spacing:.1em;color:var(--gold-dark);text-transform:uppercase}
+.tl-item h5{margin:2px 0 3px;font-family:var(--serif);font-size:14px;color:var(--brown-900)}
+.tl-item p{font-size:12.5px;color:var(--muted);margin:0}
+
+/* ============ CHECKLIST ============ */
+.chk{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px dashed var(--beige-300);cursor:pointer}
+.chk:last-of-type{border-bottom:0}
+.chk input{position:absolute;opacity:0;pointer-events:none}
+.box{
+  flex:0 0 20px;width:20px;height:20px;border-radius:6px;border:1.5px solid var(--brown-400);
+  background:var(--white);display:grid;place-items:center;margin-top:1px;transition:.15s;
+}
+.box svg{opacity:0;width:12px;height:12px;color:var(--white)}
+.chk input:checked + .box{background:var(--brown-700);border-color:var(--brown-700)}
+.chk input:checked + .box svg{opacity:1}
+.chk span.lbl{font-size:13.5px;line-height:1.5}
+.chk input:checked ~ span.lbl{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--beige-400)}
+.prog{display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.prog .bar{flex:1;margin:0}
+.prog b{font-size:12px;color:var(--brown-700);font-variant-numeric:tabular-nums;min-width:46px;text-align:right}
+
+/* ============ TRACKER ============ */
+.field{margin-bottom:12px}
+.field label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin-bottom:5px}
+.field input[type=text],.field input[type=date],.field input[type=number],.field textarea,.field select{
+  width:100%;padding:10px 12px;border:1px solid var(--beige-400);border-radius:9px;font-size:14px;
+  font-family:var(--sans);background:var(--beige-50);color:var(--ink);resize:vertical;
+}
+.field textarea{min-height:62px}
+.field input:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;background:var(--white)}
+.mood{display:flex;gap:7px}
+.mood button{
+  flex:1;padding:9px 0;border-radius:9px;border:1px solid var(--beige-400);background:var(--beige-50);
+  font-size:17px;cursor:pointer;line-height:1;
+}
+.mood button.on{background:var(--gold);border-color:var(--gold-dark);transform:scale(1.04)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:14px}
+.stat{background:var(--brown-800);color:var(--beige-100);border-radius:11px;padding:12px 10px;text-align:center}
+.stat b{display:block;font-family:var(--serif);font-size:22px;color:var(--gold);line-height:1.1}
+.stat small{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--beige-300)}
+.spark{display:flex;align-items:flex-end;gap:5px;height:72px;padding:8px 0}
+.spark div{flex:1;background:var(--beige-300);border-radius:4px 4px 0 0;position:relative;min-height:4px;transition:.3s}
+.spark div.has{background:linear-gradient(180deg,var(--gold),var(--brown-600))}
+.spark div span{position:absolute;bottom:-17px;left:0;right:0;text-align:center;font-size:9px;color:var(--muted)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;background:var(--brown-800);color:var(--beige-100);
+  border:0;border-radius:10px;padding:12px 18px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:var(--sans);width:100%;
+}
+.btn:active{background:var(--brown-900)}
+.btn.ghost{background:transparent;color:var(--brown-700);border:1px solid var(--beige-400)}
+.btn-row{display:flex;gap:9px;margin-top:4px}
+.saved{font-size:12px;color:var(--ok);text-align:center;margin-top:8px;min-height:16px}
+.note{background:var(--beige-200);border-radius:10px;padding:11px 13px;font-size:12.5px;color:var(--brown-700);border-left:3px solid var(--gold)}
+
+/* ============ QUOTE / MANIFESTO ============ */
+.manifesto{background:var(--brown-800);color:var(--beige-200);border-radius:var(--radius);padding:20px 18px;box-shadow:var(--shadow)}
+.manifesto h3{color:var(--gold);font-size:16px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.manifesto p{font-family:var(--serif);font-size:14px;line-height:1.75;color:#E8DECF}
+.manifesto p:last-child{margin-bottom:0}
+.hero{
+  background:linear-gradient(145deg,var(--brown-800),var(--brown-900));color:var(--beige-100);
+  border-radius:var(--radius);padding:22px 18px;margin-bottom:16px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.hero:after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(197,164,109,.1)}
+.hero .kicker{font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{color:var(--white);font-size:27px;margin:8px 0 6px;letter-spacing:.01em}
+.hero .sub{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--gold);margin-bottom:10px}
+.hero p{font-size:13px;color:#D8CDBD;position:relative;z-index:1;margin:0}
+.hero .meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px;position:relative;z-index:1}
+.hero .meta span{font-size:10.5px;border:1px solid rgba(197,164,109,.45);color:var(--gold);padding:4px 9px;border-radius:99px;font-weight:600}
+
+.sig{
+  background:var(--white);border:2px dashed var(--gold);border-radius:var(--radius);padding:18px 16px;text-align:center;margin-bottom:14px;
+}
+.sig small{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
+.sig p{font-family:var(--serif);font-size:19px;color:var(--brown-900);margin:9px 0 0;font-weight:700;line-height:1.35}
+
+/* ============ BOTTOM NAV ============ */
+nav.bottom{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  background:var(--brown-800);
+  border-top:1px solid rgba(197,164,109,.3);
+  display:flex;height:var(--nav-h);
+  padding-bottom:env(safe-area-inset-bottom);
+  box-shadow:0 -4px 20px rgba(43,29,19,.28);
+}
+nav.bottom button{
+  flex:1;background:none;border:0;color:#A89481;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:3px;cursor:pointer;font-family:var(--sans);font-size:9.5px;font-weight:600;
+  letter-spacing:.04em;padding:6px 2px;position:relative;transition:color .2s;
+}
+nav.bottom button svg{width:21px;height:21px}
+nav.bottom button.on{color:var(--gold)}
+nav.bottom button.on:before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:26px;height:3px;background:var(--gold);border-radius:0 0 4px 4px}
+
+footer{text-align:center;padding:18px 14px 6px;color:var(--muted);font-size:11px;line-height:1.7}
+footer b{font-family:var(--serif);color:var(--brown-700);letter-spacing:.1em}
+.toast{
+  position:fixed;left:50%;bottom:calc(var(--nav-h) + 20px);transform:translateX(-50%) translateY(20px);
+  background:var(--brown-900);color:var(--gold);padding:10px 18px;border-radius:99px;font-size:12.5px;font-weight:600;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;white-space:nowrap;
+}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+@media print{nav.bottom,header .hd-right,.search-wrap{display:none}.tab-panel{display:block!important}.card-b{display:block!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd-row">
+    <div class="ring">
+      <svg width="42" height="42" viewBox="0 0 42 42">
+        <circle cx="21" cy="21" r="17" fill="none" stroke="rgba(197,164,109,.25)" stroke-width="4"/>
+        <circle id="ringArc" cx="21" cy="21" r="17" fill="none" stroke="#C5A46D" stroke-width="4" stroke-linecap="round" stroke-dasharray="106.8" stroke-dashoffset="106.8"/>
+      </svg>
+      <b id="ringTxt">0%</b>
+    </div>
+    <div class="logo">Mario Matt<span>Branding DNA 2027</span></div>
+    <div class="hd-right">
+      <button class="icon-btn" id="btnSearch" aria-label="Cari guideline">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="tagline">“Grow Without Age Limits.” — Bertumbuh tidak mengenal batas usia.</div>
+  <div class="search-wrap" id="searchWrap">
+    <input type="search" id="searchInput" placeholder="Cari pilar, warna, KPI, checklist…" autocomplete="off">
+    <div class="search-res" id="searchRes"></div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= TAB 1 : DNA ================= -->
+<section class="tab-panel active" id="tab-dna">
+  <div class="hero">
+    <div class="kicker">Master Brand Guideline &amp; Creative Direction</div>
+    <h1>Personal Branding DNA</h1>
+    <div class="sub">Entrepreneur. Family Man. Growth Enthusiast.</div>
+    <p>Growing people, building business, and creating a meaningful life. Dokumen kerja untuk founder, content strategist, creative team, videographer, editor, dan pengelola komunitas.</p>
+    <div class="meta"><span>15 Section</span><span>5 Pilar</span><span>90-Day Roadmap</span><span>2027</span></div>
+  </div>
+
+  <div class="page-head">
+    <div class="kicker">Section 01 – 03</div>
+    <h2>DNA, Filosofi &amp; Audiens</h2>
+    <p>Fondasi identitas: siapa Mario Matt, apa yang dipercaya, dan untuk siapa konten dibuat.</p>
+  </div>
+
+  <!-- 01 -->
+  <article class="card open" id="s01">
+    <div class="card-h"><div class="no">01</div><h3>Personal Branding DNA<span class="sub">Positioning, master identity, 4 DNA utama, brand personality &amp; promise</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Mario Matt dikembangkan sebagai <b>master personal brand</b> yang menghubungkan perjalanan entrepreneur, family man, dan individu yang terus bertumbuh.</p>
+
+      <div class="block"><div class="block-t">Positioning Statement</div>
+        <div class="core">Mario Matt adalah entrepreneur dan family man yang berbagi pengalaman nyata tentang bisnis, leadership, keluarga, pekerjaan, dan pengembangan diri untuk membantu siapa pun bertumbuh tanpa batasan usia.</div>
+      </div>
+
+      <div class="block"><div class="block-t">Master Identity &amp; Purpose</div>
+        <div class="tbl-scroll"><table class="tbl"><tbody>
+          <tr><td>Master identity</td><td>MARIO MATT — Entrepreneur. Family Man. Growth Enthusiast.</td></tr>
+          <tr><td>Master tagline</td><td>GROW WITHOUT AGE LIMITS. — Bertumbuh tidak mengenal batas usia.</td></tr>
+          <tr><td>Purpose</td><td>Growing People, Building Business. Membantu orang bertumbuh menjadi pribadi yang lebih baik, membangun bisnis yang lebih sehat, dan menjalani kehidupan yang lebih bermakna melalui pengalaman nyata serta pembelajaran sehari-hari.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Empat DNA Utama</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>DNA</th><th>Makna</th><th>Bukti dalam konten</th></tr></thead><tbody>
+          <tr><td>Entrepreneur</td><td>Membangun bisnis, memecahkan masalah, menciptakan peluang.</td><td>Business decisions, sales, customer experience, business lessons.</td></tr>
+          <tr><td>Family Man</td><td>Menjalankan tanggung jawab dan membangun hubungan bermakna.</td><td>Fatherhood, family routines, priorities, values.</td></tr>
+          <tr><td>Growth Mindset</td><td>Terus belajar, mengevaluasi, dan memperbaiki diri.</td><td>Habits, learning journey, mistakes, reflection.</td></tr>
+          <tr><td>Practical Thinker</td><td>Mengubah pengalaman menjadi pelajaran yang dapat diterapkan.</td><td>Framework, actionable tips, real examples.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Brand Personality</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Dimensi</th><th>Arah</th></tr></thead><tbody>
+          <tr><td>Personality</td><td>Hangat, jujur, membumi, reflektif, optimistis, rendah hati.</td></tr>
+          <tr><td>Communication</td><td>Praktis, relatable, tidak menggurui, tidak sok tahu.</td></tr>
+          <tr><td>Leadership</td><td>Empatik, bertanggung jawab, terbuka untuk belajar.</td></tr>
+          <tr><td>Lifestyle</td><td>Modern, grounded, family-oriented.</td></tr>
+          <tr><td>Impression</td><td>Berpengalaman, tetapi tetap dalam proses belajar.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Brand Promise</div>
+        <ul class="dot">
+          <li><b>Learn Something</b> — audiens mendapatkan perspektif atau pengetahuan baru.</li>
+          <li><b>Do Something</b> — audiens mendapatkan tindakan yang dapat dicoba.</li>
+          <li><b>Become Someone Better</b> — audiens terdorong menjadi pribadi yang lebih baik.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 -->
+  <article class="card" id="s02">
+    <div class="card-h"><div class="no">02</div><h3>Brand Philosophy &amp; Manifesto<span class="sub">Makna tagline, 4 prinsip editorial, 3 dimensi growth, manifesto</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p><b>Grow Without Age Limits</b> adalah filosofi utama yang menghubungkan seluruh topik dan aktivitas Mario Matt.</p>
+      <div class="core">Pertumbuhan tidak dibatasi usia, profesi, latar belakang, maupun tahap kehidupan. Setiap orang selalu memiliki ruang untuk belajar, memperbaiki diri, membangun sesuatu, dan memulai kembali.</div>
+
+      <div class="block"><div class="block-t">Prinsip &amp; Penerjemahan Editorial</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Prinsip</th><th>Penerjemahan editorial</th></tr></thead><tbody>
+          <tr><td>Tidak terlambat untuk mulai</td><td>Cerita tentang memulai, berubah, belajar skill baru, dan mengambil kesempatan.</td></tr>
+          <tr><td>Pengalaman bukan garis finish</td><td>Cerita tentang kesalahan, evaluasi, dan kerendahan hati untuk terus belajar.</td></tr>
+          <tr><td>Tumbuh dengan tanggung jawab</td><td>Menghubungkan ambisi dengan keluarga, tim, pelanggan, dan dampak.</td></tr>
+          <tr><td>Progress kecil tetap berarti</td><td>Mengajak audiens mencatat satu kemajuan realistis setiap hari.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Tiga Dimensi Growth</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Dimensi</th><th>Fokus</th></tr></thead><tbody>
+          <tr><td>Grow Yourself</td><td>Mindset, disiplin, kemampuan, karakter, dan kebiasaan.</td></tr>
+          <tr><td>Grow Your Impact</td><td>Pekerjaan, bisnis, leadership, kontribusi, dan kesempatan.</td></tr>
+          <tr><td>Grow Your Life</td><td>Keluarga, hubungan, tanggung jawab, dan kualitas kehidupan.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block">
+        <div class="manifesto">
+          <h3>Grow Without Age Limits</h3>
+          <p>Saya percaya bahwa bertumbuh bukan hanya tentang menjadi lebih sukses. Bertumbuh adalah tentang menjadi manusia yang lebih baik, membangun sesuatu yang bernilai, memperlakukan orang lain dengan lebih baik, dan menjalankan tanggung jawab dengan lebih bijaksana.</p>
+          <p>Sebagai entrepreneur, saya belajar bahwa membangun bisnis bukan hanya tentang angka, tetapi tentang manusia dan kesempatan. Sebagai seorang ayah, saya belajar bahwa kesuksesan bukan hanya tentang apa yang bisa kita capai, tetapi juga tentang apa yang bisa kita berikan kepada keluarga.</p>
+          <p>Saya tidak membagikan perjalanan ini karena sudah memiliki semua jawaban. Saya membagikannya karena saya juga masih belajar. Karena tidak peduli berapa usia kita, dari mana kita memulai, atau sudah sejauh apa perjalanan kita, selalu ada ruang untuk bertumbuh.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 -->
+  <article class="card" id="s03">
+    <div class="card-h"><div class="no">03</div><h3>Audience &amp; Brand Promise<span class="sub">5 segmen audiens, editorial filter, tone of voice</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Target audiens utama adalah <b>everyone who wants to grow</b>. Segmentasi dilakukan berdasarkan kebutuhan dan tahap kehidupan, bukan hanya usia.</p>
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Segment</th><th>Kebutuhan</th><th>Topik relevan</th></tr></thead><tbody>
+        <tr><td>Early career / young professionals</td><td>Arah karier, skill, disiplin, kepercayaan diri.</td><td>Personal growth, leadership, productivity.</td></tr>
+        <tr><td>Professionals / managers</td><td>People management, komunikasi, pengambilan keputusan.</td><td>Leadership, business, career.</td></tr>
+        <tr><td>Entrepreneurs / business owners</td><td>Sales, strategi, tim, customer, operasional.</td><td>Business &amp; Sales, Leadership.</td></tr>
+        <tr><td>Parents / family builders</td><td>Tanggung jawab, parenting, keseimbangan hidup.</td><td>Family &amp; Fatherhood, Life Reflection.</td></tr>
+        <tr><td>People starting again</td><td>Keberanian memulai, membangun rutinitas, menemukan arah.</td><td>Personal Growth, Life Reflection.</td></tr>
+      </tbody></table></div>
+
+      <div class="block"><div class="block-t">Editorial Filter</div>
+        <div class="note">Sebelum konten diproduksi, tanyakan: <b>apakah konten ini membantu seseorang belajar, bertumbuh, atau mengambil tindakan yang lebih baik?</b> Jika tidak, cari sudut pandang yang lebih relevan atau jangan dipaksakan.</div>
+      </div>
+
+      <div class="block"><div class="block-t">Tone of Voice</div>
+        <div class="dd">
+          <div class="dd-col dd-do"><h5>Do</h5><ul>
+            <li>Ceritakan pengalaman dengan detail relevan.</li>
+            <li>Akui kesalahan dan hal yang masih dipelajari.</li>
+            <li>Berikan pelajaran yang dapat dipraktikkan.</li>
+            <li>Seimbangkan perspektif founder, pemimpin, pelanggan, dan keluarga.</li>
+            <li>Gunakan CTA yang mengundang diskusi.</li>
+          </ul></div>
+          <div class="dd-col dd-dont"><h5>Don't</h5><ul>
+            <li>Mengarang pengalaman, angka, atau pencapaian.</li>
+            <li>Berbicara seolah selalu paling benar.</li>
+            <li>Menggunakan jargon motivasi dan janji instan.</li>
+            <li>Flexing, merendahkan orang lain, atau hard selling berlebihan.</li>
+            <li>Memaksa engagement dengan ancaman atau rasa bersalah.</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ================= TAB 2 : KONTEN ================= -->
+<section class="tab-panel" id="tab-konten">
+  <div class="page-head">
+    <div class="kicker">Section 04 · 08 · 10 · 11</div>
+    <h2>Content Architecture</h2>
+    <p>Lima pilar, storytelling framework, ekosistem komunitas, dan enam kanal affiliate.</p>
+  </div>
+
+  <!-- 04 -->
+  <article class="card open" id="s04">
+    <div class="card-h"><div class="no">04</div><h3>Content Pillar Architecture<span class="sub">5 pilar · porsi · core message · signature series · contoh judul</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Lima pilar mempertahankan fondasi playbook sebelumnya, tetapi masing-masing memiliki serial, visual, dan editing signature yang berbeda.</p>
+      <div class="pill-nav" id="pillNav"></div>
+      <div id="pillarBox"></div>
+      <div class="block"><div class="block-t">Ringkasan Porsi Konten</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Pilar</th><th>Porsi</th><th>Core message</th><th>Signature series</th></tr></thead>
+          <tbody id="pillarSummary"></tbody>
+        </table></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 08 -->
+  <article class="card" id="s08">
+    <div class="card-h"><div class="no">08</div><h3>Storytelling &amp; Signature Closing<span class="sub">7 langkah storytelling, kalimat penutup wajib, contoh lengkap</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Setiap video harus memberi <b>value sebelum</b> mengajak audiens melakukan tindakan.</p>
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Step</th><th>Function</th><th>Guidance</th></tr></thead><tbody>
+        <tr><td>Hook</td><td>Membuat orang berhenti scroll.</td><td>Buka dengan masalah, kontras, pertanyaan, atau pernyataan yang kuat.</td></tr>
+        <tr><td>Real Experience</td><td>Memberi konteks nyata.</td><td>Ceritakan situasi yang benar-benar dialami atau amati.</td></tr>
+        <tr><td>Tension</td><td>Membangun konflik.</td><td>Tunjukkan kesalahan, dilema, atau ekspektasi yang tidak sesuai.</td></tr>
+        <tr><td>Realization</td><td>Mengubah perspektif.</td><td>Apa yang akhirnya dipahami?</td></tr>
+        <tr><td>Practical Lesson</td><td>Memberi manfaat.</td><td>Sampaikan tindakan atau pelajaran yang dapat dicoba.</td></tr>
+        <tr><td>Conversation CTA</td><td>Membuka percakapan.</td><td>Undang audiens berbagi pengalaman atau sudut pandang.</td></tr>
+        <tr><td>Signature Closing</td><td>Membangun ritual brand.</td><td>Akhiri setiap video dengan kalimat wajib.</td></tr>
+      </tbody></table></div>
+
+      <div class="block">
+        <div class="sig"><small>Mandatory Signature Closing</small><p>“Catat progress growth kamu hari ini.”</p></div>
+        <div class="note"><b>Eksekusi:</b> Mario mengucapkan langsung ke kamera; musik turun sedikit; teks muncul di tengah layar; nama Mario Matt / tagline kecil; durasi 2–3 detik. <b>Jangan mengganti kalimat pada outro standar.</b></div>
+      </div>
+
+      <div class="block"><div class="block-t">Contoh Storytelling</div>
+        <div class="tl">
+          <div class="tl-item"><b>Hook</b><p>Dulu saya berpikir bahwa menjadi entrepreneur berarti harus selalu terlihat kuat.</p></div>
+          <div class="tl-item"><b>Experience</b><p>Ketika membangun bisnis, ada banyak keputusan yang harus saya ambil. Tidak semuanya benar.</p></div>
+          <div class="tl-item"><b>Tension</b><p>Kadang saya merasa harus punya semua jawaban, padahal kenyataannya tidak.</p></div>
+          <div class="tl-item"><b>Realization</b><p>Saya belajar bahwa menjadi pemimpin bukan tentang selalu benar, tetapi tentang mau belajar ketika salah.</p></div>
+          <div class="tl-item"><b>Lesson</b><p>Jangan takut mengakui kesalahan. Justru dari situ kita bisa berkembang.</p></div>
+          <div class="tl-item"><b>CTA</b><p>Pernah mengalami hal yang sama?</p></div>
+          <div class="tl-item"><b>Closing</b><p>Catat progress growth kamu hari ini.</p></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 10 -->
+  <article class="card" id="s10">
+    <div class="card-h"><div class="no">10</div><h3>Content Ecosystem &amp; Community<span class="sub">5 stage funnel, konsep komunitas, 6 signature series</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Konten harus menghubungkan <b>awareness, trust, action, dan community</b>.</p>
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Stage</th><th>Goal</th><th>Content / Action</th><th>Measurement</th></tr></thead><tbody>
+        <tr><td>Awareness</td><td>Menjangkau orang baru.</td><td>Relatable hooks, short insights, life lessons.</td><td>Reach, non-follower reach.</td></tr>
+        <tr><td>Interest</td><td>Membangun ketertarikan.</td><td>Storytelling, experience, recurring series.</td><td>Watch time, profile visits.</td></tr>
+        <tr><td>Trust</td><td>Membangun kredibilitas.</td><td>Business insight, leadership, honest reflection.</td><td>Saves, shares, meaningful comments.</td></tr>
+        <tr><td>Action</td><td>Mendorong perubahan.</td><td>Practical tips, Growth Tracker, small challenge.</td><td>DM keyword, tracker downloads.</td></tr>
+        <tr><td>Community</td><td>Membangun hubungan.</td><td>Progress sharing, Q&amp;A, audience stories.</td><td>Returning viewers, repeat interactions.</td></tr>
+      </tbody></table></div>
+
+      <div class="block"><div class="block-t">Konsep Komunitas</div>
+        <div class="note">Komunitas tidak perlu langsung dibuat sebagai grup besar. Mulai dengan ritual sederhana: weekly growth prompt, berbagi satu progress, mengangkat cerita audiens dengan izin, dan mengajak orang mengevaluasi satu kebiasaan.</div>
+      </div>
+
+      <div class="block"><div class="block-t">Signature Series</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Series</th><th>Role</th><th>Example</th></tr></thead><tbody>
+          <tr><td>Catatan Praktisi</td><td>Business &amp; Sales.</td><td>Pelajaran dari keputusan, pelanggan, dan proses bisnis.</td></tr>
+          <tr><td>The Leader's Journal</td><td>Leadership &amp; People.</td><td>Kesalahan, komunikasi, dan pengalaman memimpin.</td></tr>
+          <tr><td>One Percent Better</td><td>Personal Growth.</td><td>Satu kebiasaan atau insight yang membantu bertumbuh.</td></tr>
+          <tr><td>Ayah Juga Belajar</td><td>Family &amp; Fatherhood.</td><td>Pelajaran dari rutinitas dan pengalaman sebagai ayah.</td></tr>
+          <tr><td>A Letter to Myself</td><td>Life Reflection.</td><td>Refleksi singkat tentang hidup dan prioritas.</td></tr>
+          <tr><td>Growth Notes</td><td>Cross-pillar.</td><td>Satu insight, satu pelajaran, satu tindakan.</td></tr>
+        </tbody></table></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 11 -->
+  <article class="card" id="s11">
+    <div class="card-h"><div class="no">11</div><h3>Affiliate Ecosystem<span class="sub">6 kanal spesialis + rules of relationship</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Akun personal utama tetap menjadi pusat reputasi. Enam kanal affiliate adalah kanal spesialis untuk <b>discovery, demonstrasi, perbandingan, dan rekomendasi</b>.</p>
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Channel</th><th>Focus</th><th>Content approach</th></tr></thead><tbody>
+        <tr><td>Lebih Rapi by Mario Matt</td><td>Fashion pria, parfum, grooming, skincare, sepatu, jam, tas, aksesori.</td><td>Review jujur, before-after, perbandingan, rekomendasi situasional.</td></tr>
+        <tr><td>Pilihan Ayah by Mario Matt</td><td>Parenting, mainan edukasi, perlengkapan anak, kebutuhan keluarga.</td><td>Sudut pandang ayah, demo penggunaan, solusi rutinitas.</td></tr>
+        <tr><td>Gadget Pilihan by Mario Matt</td><td>Smartphone, charger, power bank, audio, perangkat kerja.</td><td>Tes fungsi, perbandingan, spesifikasi penting, rekomendasi sesuai budget.</td></tr>
+        <tr><td>Pilihan Mario Matt</td><td>Produk general lintas kategori.</td><td>Pilihan praktis yang relevan untuk keseharian.</td></tr>
+        <tr><td>Mario Matt Coba Dulu</td><td>Produk viral / menarik yang diuji secara kritis.</td><td>Uji, review, pro-kontra, siapa yang cocok.</td></tr>
+        <tr><td>Mario Matt Buat Bisnis</td><td>Tools, perlengkapan, solusi untuk pekerja, UMKM, dan pemilik usaha.</td><td>Demo tools, efisiensi, penggunaan praktis.</td></tr>
+      </tbody></table></div>
+
+      <div class="block"><div class="block-t">Rules of Relationship</div>
+        <ul class="dot">
+          <li><b>@itsmemariomatt</b> tetap menjadi master personal brand: entrepreneur, family man, business, leadership, family, personal growth.</li>
+          <li>Jangan mengunggah video identik massal tanpa penyesuaian konteks.</li>
+          <li>Produk harus relevan dan layak direkomendasikan meskipun komisinya kecil.</li>
+          <li>Jangan menyatakan sudah memakai atau menguji produk jika belum benar-benar dilakukan.</li>
+          <li>Bedakan pengalaman langsung dengan riset spesifikasi; transparan terhadap affiliate link.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ================= TAB 3 : VISUAL ================= -->
+<section class="tab-panel" id="tab-visual">
+  <div class="page-head">
+    <div class="kicker">Section 05 · 06 · 07</div>
+    <h2>Visual &amp; Editing System</h2>
+    <p>Satu master visual identity dengan lima turunan pilar — bukan lima brand terpisah.</p>
+  </div>
+
+  <!-- 05 -->
+  <article class="card open" id="s05">
+    <div class="card-h"><div class="no">05</div><h3>Visual Identity System<span class="sub">Master palette, typography, photography direction, visual rules</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="block"><div class="block-t">Master Palette — ketuk untuk salin HEX</div>
+        <div class="sw-grid" id="swGrid"></div>
+      </div>
+
+      <div class="block"><div class="block-t">Typography</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Font</th><th>Usage</th><th>Rule</th></tr></thead><tbody>
+          <tr><td style="font-family:Georgia;font-weight:700">Georgia Bold</td><td>Headline / strong statement</td><td>Gunakan untuk judul utama dan kata kunci.</td></tr>
+          <tr><td style="font-family:Georgia;font-style:italic">Georgia Italic</td><td>Reflective / emotional statement</td><td>Gunakan terbatas untuk memberi nuansa editorial.</td></tr>
+          <tr><td style="font-family:Arial">Arial / Inter</td><td>Subtitle, body, information</td><td>Prioritaskan keterbacaan di layar ponsel.</td></tr>
+          <tr><td style="font-family:Arial;font-weight:700">Arial Bold</td><td>Keyword highlight</td><td>Gunakan untuk penekanan singkat.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Photography Direction</div>
+        <ul class="dot">
+          <li>Wajah Mario menjadi anchor visual; ekspresi harus terasa autentik.</li>
+          <li>Prioritaskan aktivitas nyata: bekerja, meeting, menulis, berjalan, membaca, dan momen keluarga yang pantas dibagikan.</li>
+          <li>Gunakan natural soft light, skin tone natural, dan background tidak ramai.</li>
+          <li>Hindari stock footage generik jika footage asli tersedia.</li>
+          <li>Jangan mengorbankan privasi keluarga demi visual.</li>
+        </ul>
+      </div>
+
+      <div class="block"><div class="block-t">Master Visual Rules</div>
+        <ul class="dot">
+          <li>Maksimal <b>5–8 kata</b> pada thumbnail.</li>
+          <li>Gunakan warna pilar sebagai aksen, bukan mengganti keseluruhan brand.</li>
+          <li>Sisakan negative space yang cukup.</li>
+          <li>Jangan menggunakan terlalu banyak icon, garis, efek glossy, atau dekorasi.</li>
+          <li>Logo / nama Mario Matt kecil dan konsisten.</li>
+          <li>Pastikan headline terbaca pada layar ponsel.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- 06 -->
+  <article class="card" id="s06">
+    <div class="card-h"><div class="no">06</div><h3>Thumbnail Direction &amp; Templates<span class="sub">1080×1920 px · 5 template pilar · quality checklist</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Format utama video vertikal adalah <b>1080 × 1920 px</b>. Thumbnail harus memiliki hierarchy yang jelas: headline, wajah / foto, lalu penanda seri.</p>
+      <div id="thumbBox"></div>
+      <div class="block"><div class="block-t">Thumbnail Quality Checklist</div>
+        <div class="prog"><div class="bar"><i data-fill="thumb"></i></div><b data-count="thumb">0/5</b></div>
+        <div data-group="thumb">
+          <label class="chk"><input type="checkbox" data-persist="thumb1"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Apakah headline terbaca saat thumbnail diperkecil?</span></label>
+          <label class="chk"><input type="checkbox" data-persist="thumb2"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Apakah foto memiliki ekspresi atau konteks yang relevan?</span></label>
+          <label class="chk"><input type="checkbox" data-persist="thumb3"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Apakah warna dan komposisi sesuai pilar?</span></label>
+          <label class="chk"><input type="checkbox" data-persist="thumb4"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Apakah hanya ada satu pesan utama?</span></label>
+          <label class="chk"><input type="checkbox" data-persist="thumb5"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Apakah identitas Mario Matt tetap terasa?</span></label>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 07 -->
+  <article class="card" id="s07">
+    <div class="card-h"><div class="no">07</div><h3>Video Editing DNA<span class="sub">Master standard, editing signature per pilar, 60-second flow</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="core">Master direction: <b>Premium Documentary + Modern Editorial.</b> Editing mendukung cerita, bukan menjadi pusat perhatian.</div>
+
+      <div class="block"><div class="block-t">Master Element Standard</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Element</th><th>Standard</th></tr></thead><tbody>
+          <tr><td>Aspect ratio</td><td>9:16 vertical</td></tr>
+          <tr><td>Resolution</td><td>1080 × 1920 px minimum</td></tr>
+          <tr><td>Frame rate</td><td>30 fps standard; 60 fps hanya jika footage slow motion dibutuhkan.</td></tr>
+          <tr><td>Camera</td><td>Medium close-up, close-up, eye-level; variasikan framing secara natural.</td></tr>
+          <tr><td>Lighting</td><td>Natural soft light; hindari harsh highlights.</td></tr>
+          <tr><td>Color grading</td><td>Warm-neutral, natural skin tone, controlled contrast.</td></tr>
+          <tr><td>Subtitle</td><td>Minimal, high contrast, keyword highlight secukupnya.</td></tr>
+          <tr><td>Sound</td><td>Voice clear and upfront; music selalu di bawah dialog.</td></tr>
+          <tr><td>Transitions</td><td>Clean cut, match cut, J-cut / L-cut, subtle fade.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Editing Signature per Pilar</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Pilar</th><th>Pace</th><th>Visual / Cutting</th><th>Sound</th></tr></thead><tbody>
+          <tr><td>Business</td><td>Medium</td><td>Office B-roll, planning, meeting, laptop, punch-in ringan pada keputusan penting.</td><td>Subtle corporate cinematic, low pulse.</td></tr>
+          <tr><td>Leadership</td><td>Slow-medium</td><td>Intimate close-up, J-cut/L-cut, reaction pause, minimal graphic.</td><td>Minimal piano / ambient.</td></tr>
+          <tr><td>Personal Growth</td><td>Slow-medium</td><td>Walking, journaling, morning routine, match cut, montage.</td><td>Warm piano / acoustic.</td></tr>
+          <tr><td>Family</td><td>Natural</td><td>Candid moments, natural sound, documentary cut, tidak terlalu staged.</td><td>Soft acoustic, room tone.</td></tr>
+          <tr><td>Life Reflection</td><td>Slow</td><td>Static frame, restrained B-roll, long pauses, fade.</td><td>Minimal piano / atmospheric.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Master Video Flow — 60 Seconds</div>
+        <div class="tl">
+          <div class="tl-item"><b>0–3s · Hook</b><h5>Mulai langsung dari kalimat kuat</h5><p>No long logo intro; close-up atau framing change.</p></div>
+          <div class="tl-item"><b>4–20s · Experience / Context</b><h5>Talking head</h5><p>Potong jeda tidak perlu, sisipkan B-roll yang relevan.</p></div>
+          <div class="tl-item"><b>20–40s · Insight</b><h5>Keyword subtitle</h5><p>Musik naik tipis; berikan ruang untuk kalimat penting.</p></div>
+          <div class="tl-item"><b>40–55s · Practical Lesson</b><h5>Kesimpulan jelas</h5><p>Numbered point atau visual sederhana bila membantu.</p></div>
+          <div class="tl-item"><b>55–60s · Signature Closing</b><h5>“Catat progress growth kamu hari ini.”</h5><p>Mario mengucapkan kalimat penutup; musik turun; tampilkan brand lock-up.</p></div>
+        </div>
+      </div>
+
+      <div class="block"><div class="block-t">Editing Notes per Pillar</div>
+        <div class="tbl-scroll"><table class="tbl"><tbody>
+          <tr><td>Business &amp; Sales</td><td>Medium pace, purposeful cuts; office / meeting B-roll; punch-in ringan; corporate cinematic bed; <b>hindari dashboard palsu dan stock footage berlebihan.</b></td></tr>
+          <tr><td>Leadership &amp; People</td><td>Slow-medium; pertahankan jeda bermakna; close-up; J-cut/L-cut; musik minimal; <b>hindari zoom agresif dan grafik seperti kelas online.</b></td></tr>
+          <tr><td>Personal Growth</td><td>Montage yang mendukung voice; match cut; warm grading; piano/acoustic; <b>hindari klise stock motivasi dan speed ramp berlebihan.</b></td></tr>
+          <tr><td>Family &amp; Fatherhood</td><td>Natural pace; ambience asli; soft acoustic; <b>jaga privasi dan martabat keluarga;</b> hindari kesan keluarga harus sempurna.</td></tr>
+          <tr><td>Life Reflection</td><td>Static atau slow movement; silence boleh digunakan; minimal piano; tidak perlu efek dramatis atau terlalu banyak kata.</td></tr>
+        </tbody></table></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ================= TAB 4 : TRACKER ================= -->
+<section class="tab-panel" id="tab-tracker">
+  <div class="page-head">
+    <div class="kicker">Section 09 — Free Community Value</div>
+    <h2>My Growth Tracker</h2>
+    <p>A little progress. Every single day. — Free personal growth journal by Mario Matt.</p>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><b id="stStreak">0</b><small>Day Streak</small></div>
+    <div class="stat"><b id="stTotal">0</b><small>Total Entry</small></div>
+    <div class="stat"><b id="stWeek">0/5</b><small>Area Hari Ini</small></div>
+  </div>
+
+  <article class="card open">
+    <div class="card-h"><div class="no">09</div><h3>Daily Tracker<span class="sub">Isi setiap hari — tersimpan otomatis di perangkat ini</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="field"><label>Date</label><input type="date" id="trDate"></div>
+      <div class="field"><label>Daily energy / mood rating</label>
+        <div class="mood" id="moodBox">
+          <button data-m="1">😔</button><button data-m="2">😐</button><button data-m="3">🙂</button><button data-m="4">😊</button><button data-m="5">🔥</button>
+        </div>
+      </div>
+
+      <div class="block"><div class="block-t">Checklist Lima Daily Actions</div>
+        <div class="prog"><div class="bar"><i id="areaFill"></i></div><b id="areaCount">0/5</b></div>
+        <div id="areaBox"></div>
+      </div>
+
+      <div class="block"><div class="block-t">Daily Reflection</div>
+        <div class="field"><label>What did I learn today?</label><textarea id="trLearn" placeholder="Apa yang saya pelajari hari ini?"></textarea></div>
+        <div class="field"><label>What progress did I make?</label><textarea id="trProgress" placeholder="Satu progress nyata hari ini…"></textarea></div>
+        <div class="field"><label>What should I improve tomorrow?</label><textarea id="trImprove" placeholder="Satu hal yang akan diperbaiki besok…"></textarea></div>
+      </div>
+
+      <div class="note" style="margin-bottom:12px">Daily reminder: <b>Progress over perfection.</b></div>
+      <div class="btn-row">
+        <button class="btn" id="saveDay">Simpan Hari Ini</button>
+        <button class="btn ghost" id="loadDay" style="max-width:120px">Muat</button>
+      </div>
+      <div class="saved" id="savedMsg"></div>
+
+      <div class="block"><div class="block-t">7 Hari Terakhir</div>
+        <div class="spark" id="spark"></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-h"><div class="no">W</div><h3>Weekly Review<span class="sub">Lima pertanyaan review mingguan</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="field"><label>My biggest win this week</label><textarea data-persist="wk1"></textarea></div>
+      <div class="field"><label>What I learned</label><textarea data-persist="wk2"></textarea></div>
+      <div class="field"><label>What needs attention?</label><textarea data-persist="wk3"></textarea></div>
+      <div class="field"><label>Next week's one priority</label><textarea data-persist="wk4"></textarea></div>
+      <div class="field"><label>One realistic action to move forward</label><textarea data-persist="wk5"></textarea></div>
+      <div class="saved">Tersimpan otomatis saat mengetik.</div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-h"><div class="no">5A</div><h3>Lima Area Pertumbuhan<span class="sub">Area, what to track, daily prompt</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Area</th><th>What to track</th><th>Daily prompt</th></tr></thead><tbody>
+        <tr><td>Mindset</td><td>Pelajaran, pola pikir, refleksi.</td><td>Apa yang saya pelajari hari ini?</td></tr>
+        <tr><td>Health</td><td>Aktivitas fisik dan perawatan diri.</td><td>Apa yang saya lakukan untuk menjaga kesehatan?</td></tr>
+        <tr><td>Career / Business</td><td>Progress kerja, bisnis, dan skill.</td><td>Apa satu progress pekerjaan atau bisnis saya?</td></tr>
+        <tr><td>Relationship</td><td>Kontribusi dan hubungan bermakna.</td><td>Siapa yang saya hubungi atau bantu hari ini?</td></tr>
+        <tr><td>Personal Development</td><td>Kebiasaan dan kemampuan baru.</td><td>Kebiasaan atau skill apa yang saya tingkatkan?</td></tr>
+      </tbody></table></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-h"><div class="no">DF</div><h3>Distribution Flow &amp; CTA<span class="sub">Discover → DM keyword → Receive → Start → Share</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Growth Tracker adalah alat gratis yang mengubah penonton menjadi pelaku growth. Ini bukan sekadar lead magnet; <b>kegunaan dan kemudahan pemakaian harus menjadi prioritas.</b></p>
+      <div class="tl">
+        <div class="tl-item"><b>Discover</b><p>Audiens menemukan konten Mario Matt dan mendengar ajakan mencatat progress.</p></div>
+        <div class="tl-item"><b>DM keyword</b><p>Audiens mengirimkan kalimat persis: <b>Grow together on 2027</b>.</p></div>
+        <div class="tl-item"><b>Receive</b><p>Tim mengirimkan link / file Growth Tracker secara gratis.</p></div>
+        <div class="tl-item"><b>Start</b><p>Audiens mulai mengisi tracker dan melakukan review mingguan.</p></div>
+        <div class="tl-item"><b>Share</b><p>Audiens dapat membagikan progress secara sukarela; minta izin sebelum repost.</p></div>
+      </div>
+      <div class="block">
+        <div class="sig"><small>CTA Copy — DM Keyword</small><p style="font-size:14.5px;font-weight:400">“Saya sudah menyiapkan Growth Tracker yang bisa kamu gunakan secara gratis untuk mulai mencatat perkembangan diri. DM saya dengan kalimat <b>Grow together on 2027</b> dan saya kirimkan aksesnya.”</p></div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ================= TAB 5 : EKSEKUSI ================= -->
+<section class="tab-panel" id="tab-eksekusi">
+  <div class="page-head">
+    <div class="kicker">Section 12 – 15 + Reference Library</div>
+    <h2>Eksekusi &amp; Monitoring</h2>
+    <p>Workflow produksi, roadmap 90 hari, KPI, checklist wajib tim kreatif.</p>
+  </div>
+
+  <!-- 12 -->
+  <article class="card open" id="s12">
+    <div class="card-h"><div class="no">12</div><h3>Production Workflow<span class="sub">Weekly cadence, 6 langkah batch production, production standards</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Produksi harus realistis dan dapat diulang. <b>Konsistensi kualitas lebih penting daripada mengejar volume</b> yang membuat kualitas turun.</p>
+      <div class="block"><div class="block-t">Recommended Weekly Cadence</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Day</th><th>Pillar</th><th>Format</th><th>Production note</th></tr></thead><tbody>
+          <tr><td>Monday</td><td>Business</td><td>Talking head</td><td>Record in batch; capture office B-roll.</td></tr>
+          <tr><td>Tuesday</td><td>Leadership</td><td>Storytelling</td><td>One real situation + one lesson.</td></tr>
+          <tr><td>Wednesday</td><td>Personal Growth</td><td>Cinematic</td><td>Voice-led montage; use footage library.</td></tr>
+          <tr><td>Thursday</td><td>Family</td><td>Documentary</td><td>Only appropriate, consent-aware family moments.</td></tr>
+          <tr><td>Friday</td><td>Business / Leadership</td><td>Talking head</td><td>Practical lesson / Q&amp;A.</td></tr>
+          <tr><td>Saturday</td><td>Life Reflection</td><td>Optional / carousel</td><td>Low-production reflective format.</td></tr>
+          <tr><td>Sunday</td><td>Growth Notes</td><td>Story / reflection</td><td>Prompt audience to review weekly progress.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Batch Production Process</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Step</th><th>Task</th><th>Output</th></tr></thead><tbody>
+          <tr><td>1. Research</td><td>Collect audience questions, real experiences, observations, and relevant topics.</td><td>Topic bank.</td></tr>
+          <tr><td>2. Script</td><td>Write hook, experience, tension, realization, lesson, CTA, closing.</td><td>Short script / talking points.</td></tr>
+          <tr><td>3. Shoot</td><td>Record talking head and supporting B-roll in batches.</td><td>Raw footage library.</td></tr>
+          <tr><td>4. Edit</td><td>Apply pillar-specific editing template, subtitle, sound, color.</td><td>Final vertical video.</td></tr>
+          <tr><td>5. Package</td><td>Create thumbnail, caption, CTA, series label.</td><td>Publish-ready asset.</td></tr>
+          <tr><td>6. Review</td><td>Check retention, saves, shares, comments, and DM response.</td><td>Learning log for next iteration.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Production Standards</div>
+        <div class="prog"><div class="bar"><i data-fill="prod"></i></div><b data-count="prod">0/6</b></div>
+        <div data-group="prod">
+          <label class="chk"><input type="checkbox" data-persist="prod1"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Shoot 9:16 vertical; keep face and important text within safe areas.</span></label>
+          <label class="chk"><input type="checkbox" data-persist="prod2"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Record clean voice audio; use external mic when available.</span></label>
+          <label class="chk"><input type="checkbox" data-persist="prod3"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Capture wide, medium, close-up, and detail B-roll for edit flexibility.</span></label>
+          <label class="chk"><input type="checkbox" data-persist="prod4"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Maintain a reusable footage library by pillar.</span></label>
+          <label class="chk"><input type="checkbox" data-persist="prod5"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Use one consistent master subtitle style with pillar-specific accent.</span></label>
+          <label class="chk"><input type="checkbox" data-persist="prod6"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Always check final closing line and brand lock-up before export.</span></label>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 13 -->
+  <article class="card" id="s13">
+    <div class="card-h"><div class="no">13</div><h3>90-Day Implementation Roadmap<span class="sub">3 fase · milestone checklist dengan progress</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Phase</th><th>Period</th><th>Focus</th><th>Key output</th></tr></thead><tbody>
+        <tr><td>01 — Establish</td><td>Day 1–30</td><td>Memperkenalkan identitas, filosofi, pilar, dan serial.</td><td>Master identity, five thumbnail styles, five editing presets, intro Growth Tracker.</td></tr>
+        <tr><td>02 — Build Trust</td><td>Day 31–60</td><td>Memperkuat real-life storytelling dan kredibilitas.</td><td>Recurring series, audience feedback, tracker usage feedback, improved hooks.</td></tr>
+        <tr><td>03 — Build Community</td><td>Day 61–90</td><td>Mengajak audiens bertumbuh bersama dan membangun partisipasi.</td><td>Growth challenge, audience progress stories, collaborations, pillar performance review.</td></tr>
+      </tbody></table></div>
+
+      <div class="block"><div class="block-t">Day 1–30 · Establish</div>
+        <div class="prog"><div class="bar"><i data-fill="p1"></i></div><b data-count="p1">0/6</b></div>
+        <div data-group="p1">
+          <label class="chk"><input type="checkbox" data-persist="p1a"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Finalisasi visual identity</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p1b"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Buat template thumbnail (5 pilar)</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p1c"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Buat editing preset (5 pilar)</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p1d"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Rekam konten perkenalan</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p1e"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Luncurkan lima signature series</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p1f"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Bagikan Growth Tracker</span></label>
+        </div>
+      </div>
+
+      <div class="block"><div class="block-t">Day 31–60 · Build Trust</div>
+        <div class="prog"><div class="bar"><i data-fill="p2"></i></div><b data-count="p2">0/5</b></div>
+        <div data-group="p2">
+          <label class="chk"><input type="checkbox" data-persist="p2a"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Perbanyak storytelling nyata</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p2b"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Uji variasi hook</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p2c"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Perkuat business dan leadership</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p2d"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Kumpulkan feedback tracker</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p2e"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Tampilkan progress audiens dengan izin</span></label>
+        </div>
+      </div>
+
+      <div class="block"><div class="block-t">Day 61–90 · Build Community</div>
+        <div class="prog"><div class="bar"><i data-fill="p3"></i></div><b data-count="p3">0/5</b></div>
+        <div data-group="p3">
+          <label class="chk"><input type="checkbox" data-persist="p3a"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Jalankan Growth Challenge</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p3b"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Buat konten dari pertanyaan komunitas</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p3c"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Kolaborasi dengan entrepreneur / praktisi</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p3d"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Evaluasi lima pilar</span></label>
+          <label class="chk"><input type="checkbox" data-persist="p3e"><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span><span class="lbl">Tentukan prioritas kuartal berikutnya</span></label>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 14 -->
+  <article class="card" id="s14">
+    <div class="card-h"><div class="no">14</div><h3>KPI &amp; Measurement<span class="sub">7 area KPI, review cadence, input angka mingguan</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Pengukuran tidak berhenti pada followers. Ukur <b>kualitas perhatian, kepercayaan, tindakan, dan hubungan komunitas.</b></p>
+      <div class="tbl-scroll"><table class="tbl">
+        <thead><tr><th>Area</th><th>KPI</th><th>What it tells us</th></tr></thead><tbody>
+        <tr><td>Brand Awareness</td><td>Reach, non-follower reach, profile visits.</td><td>Apakah brand ditemukan oleh audiens baru?</td></tr>
+        <tr><td>Content Quality</td><td>Retention, average watch time, completion rate.</td><td>Apakah cerita cukup kuat untuk ditonton?</td></tr>
+        <tr><td>Engagement</td><td>Saves, shares, meaningful comments.</td><td>Apakah konten dianggap berguna dan relevan?</td></tr>
+        <tr><td>Community</td><td>DM, returning viewers, repeat interactions.</td><td>Apakah hubungan audiens berkembang?</td></tr>
+        <tr><td>Growth Tracker</td><td>DM keyword, downloads, active users, 7-day return.</td><td>Apakah free resource benar-benar digunakan?</td></tr>
+        <tr><td>Business</td><td>Qualified leads, collaboration, relevant revenue.</td><td>Apakah reputasi membuka peluang yang tepat?</td></tr>
+        <tr><td>Affiliate</td><td>Clicks, conversion, commissions, product feedback.</td><td>Apakah rekomendasi membantu audiens mengambil keputusan?</td></tr>
+      </tbody></table></div>
+
+      <div class="block"><div class="block-t">Log KPI Mingguan</div>
+        <div id="kpiInputs"></div>
+        <div class="saved">Tersimpan otomatis di perangkat ini.</div>
+      </div>
+
+      <div class="block"><div class="block-t">Review Cadence</div>
+        <div class="tbl-scroll"><table class="tbl">
+          <thead><tr><th>Frequency</th><th>Review</th></tr></thead><tbody>
+          <tr><td>Weekly</td><td>Top 3 content, retention, saves/shares, audience questions, tracker DM/downloads.</td></tr>
+          <tr><td>Monthly</td><td>Pillar mix, repeatable winning formats, content quality, production capacity, community signals.</td></tr>
+          <tr><td>Day 30 / 60 / 90</td><td>Review phase objective, update content priorities, adjust cadence, document lessons.</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div class="block"><div class="block-t">Measurement Principle</div>
+        <div class="note">Jangan mengambil keputusan hanya dari satu video viral. Cari <b>pola performa yang berulang</b>, kualitas interaksi, dan kesesuaian dengan positioning.</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 15 -->
+  <article class="card" id="s15">
+    <div class="card-h"><div class="no">15</div><h3>Creative Team Checklist<span class="sub">12 poin wajib sebelum publish</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <div class="prog"><div class="bar"><i data-fill="team"></i></div><b data-count="team">0/12</b></div>
+      <div data-group="team" id="teamBox"></div>
+      <div class="btn-row" style="margin-top:14px">
+        <button class="btn ghost" id="resetTeam">Reset untuk konten berikutnya</button>
+      </div>
+      <div class="block">
+        <div class="manifesto">
+          <h3>The Brand in One System</h3>
+          <p><b>GROW WITHOUT AGE LIMITS</b> — filosofi.<br><b>CATAT PROGRESS GROWTH KAMU HARI INI</b> — ritual.<br><b>MY GROWTH TRACKER</b> — alat untuk mengambil tindakan.</p>
+          <p style="font-style:italic;color:var(--gold)">Satu identitas. Banyak pintu masuk. Satu perjalanan growth.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- REF -->
+  <article class="card" id="sref">
+    <div class="card-h"><div class="no">R</div><h3>Creative Reference Library<span class="sub">Cara pakai, reference log fields, non-imitation rule, 9 akun</span></h3>
+      <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div class="card-b">
+      <p>Simpan link ke <b>video/postingan spesifik</b> yang benar-benar relevan, bukan hanya profil creator. Catat hook, thumbnail, editing, sound, storytelling, dan alasan konten tersebut berhasil. Satu creator dapat menjadi referensi untuk beberapa format yang berbeda.</p>
+      <div class="block"><div class="block-t">Reference Log Fields</div>
+        <p><span class="tag">Creator</span><span class="tag">Content pillar</span><span class="tag">Specific post URL</span><span class="tag">Hook style</span><span class="tag">Thumbnail composition</span><span class="tag">Editing</span><span class="tag">Sound</span><span class="tag">Story structure</span><span class="tag">Adaptation idea</span></p>
+      </div>
+      <div class="block"><div class="block-t">Non-Imitation Rule</div>
+        <div class="note">Jangan menyalin naskah, identitas visual, atau format secara utuh. Referensi dipakai untuk <b>mempelajari teknik</b> dan membangun bahasa kreatif Mario Matt yang khas.</div>
+      </div>
+      <div class="block"><div class="block-t">Creator Reference — Accounts</div>
+        <ul class="dot" id="refList"></ul>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    <b>MARIO MATT</b><br>Growing People, Building Business.<br>
+    <small>Personal Branding DNA 2027 · Master Brand Guideline &amp; Creative Direction</small>
+  </footer>
+</section>
+
+</main>
+
+<nav class="bottom" id="nav">
+  <button data-tab="tab-dna" class="on">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3c-2.5 3-2.5 6 0 9s2.5 6 0 9"/><path d="M7 5c2 2 2 5 0 7s-2 5 0 7"/><path d="M17 5c-2 2-2 5 0 7s2 5 0 7"/></svg>
+    DNA
+  </button>
+  <button data-tab="tab-konten">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+    Konten
+  </button>
+  <button data-tab="tab-visual">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>
+    Visual
+  </button>
+  <button data-tab="tab-tracker">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+    Tracker
+  </button>
+  <button data-tab="tab-eksekusi">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 11l2 2 4-4"/><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4"/></svg>
+    Eksekusi
+  </button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   MARIO MATT — PERSONAL BRANDING DNA 2027
+   Dashboard monitoring & interactive guideline
+   ============================================================ */
+var LS = 'mm2027.';
+function get(k,d){ try{ var v=localStorage.getItem(LS+k); return v===null?d:v; }catch(e){ return d; } }
+function set(k,v){ try{ localStorage.setItem(LS+k,v); }catch(e){} }
+function del(k){ try{ localStorage.removeItem(LS+k); }catch(e){} }
+function $(s,r){ return (r||document).querySelector(s); }
+function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+var toastT;
+function toast(msg){
+  var t=$('#toast'); t.textContent=msg; t.classList.add('on');
+  clearTimeout(toastT); toastT=setTimeout(function(){ t.classList.remove('on'); },1700);
+}
+
+/* ---------- DATA : PILLARS ---------- */
+var PILLARS = [
+ { key:'business', no:'01', name:'Business & Sales', porsi:25,
+   core:'Building business is a continuous learning process.',
+   series:'Catatan Praktisi / Behind The Business',
+   focus:'Sales, negotiation, customer experience, business strategy, marketing, Meverse journey, business decisions, kesalahan dan pembelajaran entrepreneur.',
+   titles:['Omzet besar belum tentu bisnis sehat','Saya belajar sesuatu dari kehilangan klien','Jangan bangun bisnis hanya karena tren','3 hal yang saya evaluasi sebelum mengambil keputusan'],
+   visual:'Bold editorial, charcoal, muted gold, office B-roll, medium pace.',
+   thumb:{ comp:'Portrait atau aktivitas kerja di sisi kanan; headline tegas di sisi kiri; label seri di atas.',
+           pal:'charcoal #202B36 + muted gold #C5A46D + white',
+           typo:'Georgia Bold; headline uppercase; 5–8 kata.',
+           heads:['BISNIS BESAR BELUM TENTU BISNIS SEHAT','JANGAN ASAL KEJAR OMZET'],
+           colors:['#202B36','#C5A46D','#FFFFFF'] },
+   edit:{ pace:'Medium', cut:'Office B-roll, planning, meeting, laptop, punch-in ringan pada keputusan penting.', sound:'Subtle corporate cinematic, low pulse.',
+          note:'Medium pace, purposeful cuts; office / meeting B-roll; punch-in ringan; corporate cinematic bed; hindari dashboard palsu dan stock footage berlebihan.' } },
+
+ { key:'leadership', no:'02', name:'Leadership & People', porsi:25,
+   core:'Business grows when people grow.',
+   series:"The Leader's Journal",
+   focus:'People management, leadership mistakes, team development, communication, conflict management, engagement, trust, accountability.',
+   titles:['Tidak semua karyawan yang diam berarti baik-baik saja','Pemimpin tidak harus selalu punya jawaban','Jangan hanya mencari karyawan pintar'],
+   visual:'Intimate portrait, deep navy, warm grey, close-up, slow-medium pacing.',
+   thumb:{ comp:'Close-up ekspresi atau portrait; headline seperti statement; background tidak ramai.',
+           pal:'deep navy #2A3744 + warm grey + soft white',
+           typo:'Georgia Bold / Arial Bold; headline tegas namun tidak agresif.',
+           heads:['PEMIMPIN JUGA BISA SALAH','TIM YANG DIAM BELUM TENTU BAIK-BAIK SAJA'],
+           colors:['#2A3744','#9A8F84','#F8F7F3'] },
+   edit:{ pace:'Slow-medium', cut:'Intimate close-up, J-cut/L-cut, reaction pause, minimal graphic.', sound:'Minimal piano / ambient.',
+          note:'Slow-medium; pertahankan jeda bermakna; close-up; J-cut/L-cut; musik minimal; hindari zoom agresif dan grafik seperti kelas online.' } },
+
+ { key:'growth', no:'03', name:'Personal Growth', porsi:20,
+   core:'You are never too old to become better.',
+   series:'One Percent Better / Satu Hal yang Saya Pelajari',
+   focus:'Mindset, discipline, habit building, self-awareness, learning journey, productivity, overcoming failure.',
+   titles:['Umur bertambah, apakah kita bertumbuh?','Jangan tunggu motivasi','1% better every day','Saya sedang memperbaiki 3 hal ini'],
+   visual:'Warm cream, beige, cinematic montage, journaling and walking B-roll.',
+   thumb:{ comp:'Portrait atau walking / journaling frame; negative space luas; headline emosional.',
+           pal:'warm cream #EDE7DC + dark ink + muted brown',
+           typo:'Georgia Regular / Italic; pendek dan reflektif.',
+           heads:['JANGAN BERHENTI BERTUMBUH','1% BETTER EVERY DAY'],
+           colors:['#EDE7DC','#262727','#8C6F52'] },
+   edit:{ pace:'Slow-medium', cut:'Walking, journaling, morning routine, match cut, montage.', sound:'Warm piano / acoustic.',
+          note:'Montage yang mendukung voice; match cut; warm grading; piano/acoustic; hindari klise stock motivasi dan speed ramp berlebihan.' } },
+
+ { key:'family', no:'04', name:'Family & Fatherhood', porsi:20,
+   core:'Building a better future starts at home.',
+   series:'Ayah Juga Belajar',
+   focus:'Fatherhood, parenting lessons, family responsibility, quality time, financial responsibility, values for children.',
+   titles:['Menjadi ayah mengubah cara saya melihat kesuksesan','Anak tidak hanya membutuhkan uang kita','Apa yang ingin saya wariskan?'],
+   visual:'Warm documentary, candid family photography, natural pacing, soft acoustic.',
+   thumb:{ comp:'Candid family moment atau detail aktivitas; hindari pose terlalu staged.',
+           pal:'warm beige + soft brown + cream',
+           typo:'Georgia; natural and warm.',
+           heads:['ANAK ADALAH ALASAN SAYA','AYAH JUGA MASIH BELAJAR'],
+           colors:['#D3BFA2','#8C6F52','#F7F1E7'] },
+   edit:{ pace:'Natural', cut:'Candid moments, natural sound, documentary cut, tidak terlalu staged.', sound:'Soft acoustic, room tone.',
+          note:'Natural pace; ambience asli; soft acoustic; jaga privasi dan martabat keluarga; hindari kesan keluarga harus sempurna.' } },
+
+ { key:'life', no:'05', name:'Life Reflection', porsi:10,
+   core:'Life is not only what you achieve, but who you become.',
+   series:'A Letter to Myself',
+   focus:'Makna kesuksesan, relationships, gratitude, life lessons, perspective, time, priorities, meaningful living.',
+   titles:['Tidak semua hal harus kita menangkan','Ada harga yang tidak layak dibayar untuk kesuksesan','Mungkin kita tidak kekurangan waktu'],
+   visual:'Moody charcoal, warm grey, muted gold, static frame, slow monologue.',
+   thumb:{ comp:'Portrait moody atau silhouette; headline pendek; banyak ruang kosong.',
+           pal:'charcoal #252627 + muted gold + warm grey',
+           typo:'Georgia Italic untuk statement emosional.',
+           heads:['HIDUP BUKAN PERLOMBAAN','TIDAK SEMUA HARUS DIMENANGKAN'],
+           colors:['#252627','#C5A46D','#9A8F84'] },
+   edit:{ pace:'Slow', cut:'Static frame, restrained B-roll, long pauses, fade.', sound:'Minimal piano / atmospheric.',
+          note:'Static atau slow movement; silence boleh digunakan; minimal piano; tidak perlu efek dramatis atau terlalu banyak kata.' } }
+];
+
+/* ---------- RENDER PILLARS ---------- */
+var activePillar = 0;
+function renderPillNav(){
+  $('#pillNav').innerHTML = PILLARS.map(function(p,i){
+    return '<button data-i="'+i+'" class="'+(i===activePillar?'on':'')+'">'+esc(p.name)+'</button>';
+  }).join('');
+}
+function renderPillar(){
+  var p = PILLARS[activePillar];
+  $('#pillarBox').innerHTML =
+    '<div class="card pillar-card" style="margin-top:4px;box-shadow:none">'+
+      '<div class="card-b" style="display:block;border-top:0;padding-top:14px">'+
+        '<div class="pillar-top"><div class="share">'+p.porsi+'%</div>'+
+          '<div><h4 style="font-size:16px">'+esc(p.name)+'</h4>'+
+          '<small style="color:var(--muted)">Signature series: '+esc(p.series)+'</small></div></div>'+
+        '<div class="bar"><i style="width:'+p.porsi+'%"></i></div>'+
+        '<div class="core">'+esc(p.core)+'</div>'+
+        '<div class="block"><div class="block-t">Focus</div><p style="font-size:13.5px">'+esc(p.focus)+'</p></div>'+
+        '<div class="block"><div class="block-t">Contoh Judul</div><ul class="dot">'+p.titles.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul></div>'+
+        '<div class="block"><div class="block-t">Visual Signature</div><p style="font-size:13.5px">'+esc(p.visual)+'</p></div>'+
+        '<div class="block"><div class="block-t">Editing Signature</div>'+
+          '<div class="tbl-scroll"><table class="tbl"><tbody>'+
+          '<tr><td>Pace</td><td>'+esc(p.edit.pace)+'</td></tr>'+
+          '<tr><td>Visual / Cutting</td><td>'+esc(p.edit.cut)+'</td></tr>'+
+          '<tr><td>Sound</td><td>'+esc(p.edit.sound)+'</td></tr>'+
+          '</tbody></table></div></div>'+
+      '</div>'+
+    '</div>';
+}
+function renderSummary(){
+  $('#pillarSummary').innerHTML = PILLARS.map(function(p){
+    return '<tr><td>'+esc(p.name)+'</td><td>'+p.porsi+'%</td><td>'+esc(p.core)+'</td><td>'+esc(p.series)+'</td></tr>';
+  }).join('');
+}
+function renderThumbs(){
+  $('#thumbBox').innerHTML = PILLARS.map(function(p){
+    return '<div class="block"><div class="block-t">'+p.no+'. '+esc(p.name.toUpperCase())+'</div>'+
+      '<div style="display:flex;gap:4px;margin-bottom:8px">'+p.thumb.colors.map(function(c){
+        return '<div style="flex:1;height:30px;border-radius:6px;border:1px solid var(--beige-300);background:'+c+'"></div>';}).join('')+'</div>'+
+      '<div class="tbl-scroll"><table class="tbl"><tbody>'+
+      '<tr><td>Composition</td><td>'+esc(p.thumb.comp)+'</td></tr>'+
+      '<tr><td>Palette</td><td>'+esc(p.thumb.pal)+'</td></tr>'+
+      '<tr><td>Typography</td><td>'+esc(p.thumb.typo)+'</td></tr>'+
+      '<tr><td>Headline examples</td><td>'+p.thumb.heads.map(esc).join('; ')+'</td></tr>'+
+      '</tbody></table></div></div>';
+  }).join('');
+}
+
+/* ---------- PALETTE ---------- */
+var PALETTE = [
+  {n:'Deep Charcoal', h:'#202B36', r:'Primary brand, cover, dark backgrounds.'},
+  {n:'Warm Cream',    h:'#EDE7DC', r:'Secondary background, editorial canvas.'},
+  {n:'Muted Gold',    h:'#C5A46D', r:'Accent, highlights, fine details.'},
+  {n:'Soft White',    h:'#F8F7F3', r:'Text and clean backgrounds.'},
+  {n:'Dark Ink',      h:'#262727', r:'Body text and contrast.'}
+];
+function renderSwatches(){
+  $('#swGrid').innerHTML = PALETTE.map(function(c){
+    return '<div class="sw" data-hex="'+c.h+'"><div class="chip" style="background:'+c.h+'"></div>'+
+      '<div class="meta"><b>'+esc(c.n)+'</b><code>'+c.h+'</code><small>'+esc(c.r)+'</small></div></div>';
+  }).join('');
+  $$('#swGrid .sw').forEach(function(el){
+    el.addEventListener('click',function(){
+      var hex=el.getAttribute('data-hex');
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(hex).then(function(){toast(hex+' disalin');},function(){toast(hex);}); }
+      else { toast(hex); }
+    });
+  });
+}
+
+/* ---------- TEAM CHECKLIST (15) ---------- */
+var TEAM = [
+ 'Konten terhubung dengan filosofi Grow Without Age Limits.',
+ 'Konten masuk ke salah satu dari lima pilar atau Growth Notes.',
+ 'Pengalaman dan klaim dapat dipertanggungjawabkan.',
+ 'Hook kuat dan relevan dengan kebutuhan audiens.',
+ 'Thumbnail mengikuti identitas pilar; headline maksimal 5–8 kata.',
+ 'Editing sesuai tempo dan karakter pilar.',
+ 'Audio voice jelas; subtitle terbaca di layar ponsel.',
+ 'Konten memberikan minimal satu practical lesson.',
+ 'CTA mengundang percakapan atau tindakan, tidak memaksa.',
+ 'Video diakhiri dengan kalimat persis: “Catat progress growth kamu hari ini.”',
+ 'Privasi keluarga dan orang lain dihormati.',
+ 'Affiliate disclosure digunakan bila relevan.'
+];
+function renderTeam(){
+  $('#teamBox').innerHTML = TEAM.map(function(t,i){
+    return '<label class="chk"><input type="checkbox" data-persist="team'+i+'"><span class="box">'+
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span>'+
+      '<span class="lbl">'+t+'</span></label>';
+  }).join('');
+}
+
+/* ---------- REFERENCE ACCOUNTS ---------- */
+var REFS = ['Steven Bartlett','Ali Abdaal','GaryVee','Garrett Gee','Simon Sinek','Alex Hormozi','Fellexandro Ruby','Yohanes Auri','The Dad Chats'];
+function renderRefs(){
+  $('#refList').innerHTML = REFS.map(function(r){
+    return '<li><b>'+esc(r)+'</b> <small style="color:var(--muted)">— Instagram</small></li>';
+  }).join('');
+}
+
+/* ---------- KPI INPUTS ---------- */
+var KPIS = [
+ {k:'reach',   l:'Reach / non-follower reach'},
+ {k:'visits',  l:'Profile visits'},
+ {k:'ret',     l:'Retention / avg watch time (%)'},
+ {k:'saves',   l:'Saves'},
+ {k:'shares',  l:'Shares'},
+ {k:'dm',      l:'DM keyword “Grow together on 2027”'},
+ {k:'dl',      l:'Tracker downloads'},
+ {k:'return7', l:'Tracker 7-day return (user)'},
+ {k:'leads',   l:'Qualified leads / collaboration'},
+ {k:'aff',     l:'Affiliate clicks / conversion'}
+];
+function renderKPI(){
+  $('#kpiInputs').innerHTML = KPIS.map(function(x){
+    return '<div class="field"><label>'+esc(x.l)+'</label><input type="text" inputmode="numeric" data-persist="kpi_'+x.k+'" placeholder="0"></div>';
+  }).join('');
+}
+
+/* ---------- PERSISTENCE ---------- */
+function bindPersist(root){
+  $$('[data-persist]',root).forEach(function(el){
+    var k = el.getAttribute('data-persist');
+    if(el.type==='checkbox'){
+      el.checked = get('c.'+k,'0')==='1';
+      el.addEventListener('change',function(){ set('c.'+k, el.checked?'1':'0'); updateAllProgress(); });
+    } else {
+      var v = get('t.'+k,''); if(v) el.value=v;
+      el.addEventListener('input',function(){ set('t.'+k, el.value); });
+    }
+  });
+}
+
+/* ---------- PROGRESS ---------- */
+function groupProgress(name){
+  var box = document.querySelector('[data-group="'+name+'"]');
+  if(!box) return [0,0];
+  var all = $$('input[type=checkbox]',box);
+  var done = all.filter(function(i){return i.checked;}).length;
+  return [done, all.length];
+}
+function updateAllProgress(){
+  ['thumb','prod','p1','p2','p3','team'].forEach(function(g){
+    var r = groupProgress(g);
+    var fill = document.querySelector('[data-fill="'+g+'"]');
+    var cnt  = document.querySelector('[data-count="'+g+'"]');
+    if(fill) fill.style.width = (r[1]? (r[0]/r[1]*100):0)+'%';
+    if(cnt)  cnt.textContent = r[0]+'/'+r[1];
+  });
+  // master ring = semua checkbox guideline
+  var all = $$('input[type=checkbox][data-persist]').filter(function(i){ return i.getAttribute('data-persist').indexOf('area_')!==0; });
+  var done = all.filter(function(i){return i.checked;}).length;
+  var pct = all.length? Math.round(done/all.length*100):0;
+  var C = 2*Math.PI*17;
+  $('#ringArc').setAttribute('stroke-dashoffset', C - C*pct/100);
+  $('#ringTxt').textContent = pct+'%';
+}
+
+/* ---------- TRACKER ---------- */
+var AREAS = [
+ {k:'mindset', l:'Learning — Mindset', p:'Apa yang saya pelajari hari ini?'},
+ {k:'health',  l:'Health', p:'Apa yang saya lakukan untuk menjaga kesehatan?'},
+ {k:'career',  l:'Work / Business', p:'Apa satu progress pekerjaan atau bisnis saya?'},
+ {k:'rel',     l:'Relationship', p:'Siapa yang saya hubungi atau bantu hari ini?'},
+ {k:'dev',     l:'Personal Habit', p:'Kebiasaan atau skill apa yang saya tingkatkan?'}
+];
+function todayStr(d){ d=d||new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function loadLog(){ try{ return JSON.parse(get('log','{}'))||{}; }catch(e){ return {}; } }
+function saveLog(o){ set('log', JSON.stringify(o)); }
+
+function renderAreas(){
+  $('#areaBox').innerHTML = AREAS.map(function(a){
+    return '<label class="chk"><input type="checkbox" class="area" data-a="'+a.k+'"><span class="box">'+
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5"><path d="M4 12l5 5L20 6"/></svg></span>'+
+      '<span class="lbl"><b>'+esc(a.l)+'</b><br><small style="color:var(--muted)">'+esc(a.p)+'</small></span></label>';
+  }).join('');
+  $$('#areaBox .area').forEach(function(i){ i.addEventListener('change', updateAreaCount); });
+}
+function updateAreaCount(){
+  var all=$$('#areaBox .area'), done=all.filter(function(i){return i.checked;}).length;
+  $('#areaFill').style.width=(done/all.length*100)+'%';
+  $('#areaCount').textContent=done+'/'+all.length;
+  $('#stWeek').textContent=done+'/5';
+}
+var mood = 0;
+function setMood(m){
+  mood = m;
+  $$('#moodBox button').forEach(function(b){ b.classList.toggle('on', parseInt(b.getAttribute('data-m'),10)===m); });
+}
+function fillForm(date){
+  var log = loadLog(), e = log[date];
+  $$('#areaBox .area').forEach(function(i){ i.checked = !!(e && e.a && e.a.indexOf(i.getAttribute('data-a'))>-1); });
+  setMood(e? (e.m||0) : 0);
+  $('#trLearn').value    = e? (e.l||'') : '';
+  $('#trProgress').value = e? (e.p||'') : '';
+  $('#trImprove').value  = e? (e.i||'') : '';
+  updateAreaCount();
+}
+function saveDay(){
+  var date = $('#trDate').value || todayStr();
+  var log = loadLog();
+  var areas = $$('#areaBox .area').filter(function(i){return i.checked;}).map(function(i){return i.getAttribute('data-a');});
+  log[date] = { a:areas, m:mood, l:$('#trLearn').value, p:$('#trProgress').value, i:$('#trImprove').value };
+  saveLog(log);
+  renderStats(); renderSpark();
+  $('#savedMsg').textContent='✓ Tersimpan untuk '+date;
+  toast('Progress tersimpan');
+  setTimeout(function(){ $('#savedMsg').textContent=''; },2600);
+}
+function renderStats(){
+  var log = loadLog(), keys = Object.keys(log);
+  $('#stTotal').textContent = keys.length;
+  // streak: hitung mundur dari hari ini (atau kemarin bila hari ini belum diisi)
+  function filled(k){ return !!(log[k] && (log[k].a||[]).length>0); }
+  var s=0, d=new Date();
+  if(!filled(todayStr(d))) d.setDate(d.getDate()-1);
+  while(filled(todayStr(d))){ s++; d.setDate(d.getDate()-1); }
+  $('#stStreak').textContent = s;
+}
+function renderSpark(){
+  var log = loadLog(), out='';
+  for(var i=6;i>=0;i--){
+    var d=new Date(); d.setDate(d.getDate()-i);
+    var k=todayStr(d), e=log[k], n=e?(e.a||[]).length:0;
+    out += '<div class="'+(n?'has':'')+'" style="height:'+Math.max(6,n/5*100)+'%" title="'+k+': '+n+'/5"><span>'+['M','S','S','R','K','J','S'][d.getDay()===0?0:d.getDay()]+'</span></div>';
+  }
+  $('#spark').innerHTML=out;
+}
+
+/* ---------- TABS ---------- */
+function showTab(id){
+  $$('.tab-panel').forEach(function(p){ p.classList.toggle('active', p.id===id); });
+  $$('#nav button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-tab')===id); });
+  set('tab', id);
+  window.scrollTo({top:0,behavior:'instant'in document.documentElement.style?'instant':'auto'});
+}
+$$('#nav button').forEach(function(b){
+  b.addEventListener('click',function(){ showTab(b.getAttribute('data-tab')); });
+});
+
+/* ---------- ACCORDION ---------- */
+document.addEventListener('click',function(e){
+  var h = e.target.closest ? e.target.closest('.card-h') : null;
+  if(h && h.parentElement.classList.contains('card')){ h.parentElement.classList.toggle('open'); }
+});
+
+/* ---------- SEARCH ---------- */
+var INDEX = [];
+function buildIndex(){
+  INDEX = [];
+  $$('.tab-panel').forEach(function(panel){
+    var tabId = panel.id;
+    var tabName = ({'tab-dna':'DNA','tab-konten':'Konten','tab-visual':'Visual','tab-tracker':'Tracker','tab-eksekusi':'Eksekusi'})[tabId];
+    $$('.card',panel).forEach(function(card){
+      var h3 = $('.card-h h3',card);
+      if(h3) INDEX.push({ t:h3.childNodes[0].textContent.trim(), tab:tabId, tabName:tabName, el:card, body:card.textContent.toLowerCase() });
+    });
+  });
+}
+function doSearch(q){
+  q = q.trim().toLowerCase();
+  var box = $('#searchRes');
+  if(q.length<2){ box.innerHTML=''; return; }
+  var hits = INDEX.filter(function(x){ return x.t.toLowerCase().indexOf(q)>-1 || x.body.indexOf(q)>-1; }).slice(0,12);
+  if(!hits.length){ box.innerHTML='<button disabled>Tidak ditemukan.</button>'; return; }
+  box.innerHTML = hits.map(function(x,i){ return '<button data-k="'+i+'"><b>'+x.tabName+'</b>'+esc(x.t)+'</button>'; }).join('');
+  $$('#searchRes button').forEach(function(btn,i){
+    btn.addEventListener('click',function(){
+      var x = hits[i];
+      showTab(x.tab); x.el.classList.add('open');
+      $('#searchWrap').classList.remove('on'); $('#searchInput').value=''; box.innerHTML='';
+      setTimeout(function(){ x.el.scrollIntoView({behavior:'smooth',block:'start'}); },120);
+    });
+  });
+}
+$('#btnSearch').addEventListener('click',function(){
+  var w=$('#searchWrap'); w.classList.toggle('on');
+  if(w.classList.contains('on')) setTimeout(function(){ $('#searchInput').focus(); },80);
+});
+$('#searchInput').addEventListener('input',function(){ doSearch(this.value); });
+
+/* ---------- INIT ---------- */
+renderPillNav(); renderPillar(); renderSummary(); renderThumbs();
+renderSwatches(); renderTeam(); renderRefs(); renderKPI(); renderAreas();
+
+$('#pillNav').addEventListener('click',function(e){
+  var b = e.target.closest('button'); if(!b) return;
+  activePillar = parseInt(b.getAttribute('data-i'),10);
+  renderPillNav(); renderPillar();
+});
+
+bindPersist(document);
+updateAllProgress();
+
+$('#trDate').value = todayStr();
+fillForm(todayStr());
+renderStats(); renderSpark();
+
+$('#saveDay').addEventListener('click', saveDay);
+$('#loadDay').addEventListener('click', function(){ fillForm($('#trDate').value||todayStr()); toast('Data dimuat'); });
+$('#trDate').addEventListener('change', function(){ fillForm(this.value); });
+$('#moodBox').addEventListener('click', function(e){
+  var b=e.target.closest('button'); if(!b) return;
+  setMood(parseInt(b.getAttribute('data-m'),10));
+});
+$('#resetTeam').addEventListener('click', function(){
+  TEAM.forEach(function(_,i){ del('c.team'+i); });
+  $$('[data-group="team"] input').forEach(function(i){ i.checked=false; });
+  updateAllProgress(); toast('Checklist direset');
+});
+
+buildIndex();
+var last = get('tab','tab-dna');
+if(document.getElementById(last)) showTab(last);
+</script>
+</body>
+</html>
